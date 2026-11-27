@@ -1,6 +1,6 @@
 # dots_pp
 
-The public support page and privacy policy for the Dots iPhone and iPad app.
+The public support page and privacy policy for the Dots Mosaic iPhone and iPad app.
 
 - Support: https://ajbertra91.github.io/dots_pp/
 - Privacy policy: https://ajbertra91.github.io/dots_pp/privacy.html
